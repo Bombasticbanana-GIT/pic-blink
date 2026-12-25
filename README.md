@@ -1,2 +1,2 @@
 # pic-blink
-pic blink multiple leed
+pic blink multiple led
